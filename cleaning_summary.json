@@ -1,0 +1,23 @@
+{
+  "source_file": "data/raw/marketing_campaign.csv",
+  "original_rows": 2240,
+  "original_columns": 29,
+  "original_missing_cells": 24,
+  "exact_duplicate_rows_removed": 0,
+  "duplicate_customer_ids_removed": 0,
+  "missing_income_values_imputed": 24,
+  "income_imputation_value": 51381.5,
+  "invalid_birth_years_before_1900_imputed": 2,
+  "birth_year_imputation_value": 1970,
+  "invalid_dates_coerced": 0,
+  "constant_columns_removed": [
+    "z_costcontact",
+    "z_revenue"
+  ],
+  "final_rows": 2240,
+  "final_columns": 27,
+  "final_missing_cells": 0,
+  "final_duplicate_rows": 0,
+  "date_format": "YYYY-MM-DD",
+  "column_naming": "lowercase_snake_case"
+}
